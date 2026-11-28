@@ -346,6 +346,10 @@ def bootstrap_cross_references() -> dict[str, Any]:
         r = set_apprentice_artisan(i, i)
         results.append(r)
 
+    # 学徒小满 → 原班师傅沈师傅（跨所续学的原班关系）
+    r = set_apprentice_artisan(4, 4)
+    results.append(r)
+
     # skill_card[1-3] → craft_category[1-3]
     for i in (1, 2, 3):
         r = set_skill_card_category(i, i)
